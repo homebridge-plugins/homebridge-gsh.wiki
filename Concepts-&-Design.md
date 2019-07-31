@@ -40,3 +40,4 @@ Depending on your geographical location, this all happens in 100-300ms.
 The Google Smart Home Action is published in the Google Assistant library and allows you to connect your Google Home to Homebridge. For further information please see the following reference material:
 
 * [Developers - Google Smart Home Actions](https://developers.google.com/actions/smarthome/)
+* [Developers - Smart Home Intents](https://developers.google.com/actions/smarthome/concepts/intents)
