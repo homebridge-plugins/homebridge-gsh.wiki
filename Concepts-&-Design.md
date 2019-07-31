@@ -35,7 +35,7 @@ When the Google Assistant wants to make a request, for example, to turn on the l
 
 Depending on your geographical location, this all happens in 100-300ms.
 
-The `homebridge-gsh.iot.oz.nu` broker server is currently hosted by AWS in `us-west-2` region. The server side code is included in this projects repository.
+The server side code is included in this projects repository and is currently hosted by AWS in `us-west-2` region. 
 
 ## Google Smart Home Action
 
