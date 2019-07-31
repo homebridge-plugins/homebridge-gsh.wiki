@@ -33,9 +33,7 @@ When the Google Assistant wants to make a request, for example, to turn on the l
 3. Once your Homebridge instance has turned on the lights, `homebridge-gsh` will send a message back the broker via the WebSocket connection with the result of the action.
 4. The broker will respond to the HTTPS POST request with the results.
 
-Depending on your geographical location, this all happens in 100-300ms.
-
-The server side code is included in this projects repository and is currently hosted by AWS in `us-west-2` region. 
+Depending on your geographical location, this all happens in 100-300ms. The server side code is included in this projects repository and is currently hosted by AWS in `us-west-2` region. 
 
 ## Google Smart Home Action
 
