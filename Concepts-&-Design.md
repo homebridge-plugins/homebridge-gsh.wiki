@@ -35,6 +35,8 @@ When the Google Assistant wants to make a request, for example, to turn on the l
 
 Depending on your geographical location, this all happens in 100-300ms.
 
+The `homebridge-gsh.iot.oz.nu` broker server is currently hosted on AWS in `us-west-2` region.
+
 ## Google Smart Home Action
 
 The Google Smart Home Action is published in the Google Assistant library and allows you to connect your Google Home to Homebridge. For further information please see the following reference material:
