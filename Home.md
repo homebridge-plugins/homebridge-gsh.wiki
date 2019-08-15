@@ -4,11 +4,11 @@
 
 ## Add Homebridge To Google Home App
 
-<img width="200" src="https://user-images.githubusercontent.com/3979615/63128758-22049b80-bff9-11e9-82ab-114ccd42e961.PNG">
+<img width="230" src="https://user-images.githubusercontent.com/3979615/63128758-22049b80-bff9-11e9-82ab-114ccd42e961.PNG">
 
-<img width="200" src="https://user-images.githubusercontent.com/3979615/63129015-d43c6300-bff9-11e9-836b-e7638e6ebad4.PNG">
+<img width="230" src="https://user-images.githubusercontent.com/3979615/63129015-d43c6300-bff9-11e9-836b-e7638e6ebad4.PNG">
 
-<img width="200" src="https://user-images.githubusercontent.com/3979615/63129126-149be100-bffa-11e9-9044-0c914657a30b.PNG">
+<img width="230" src="https://user-images.githubusercontent.com/3979615/63129126-149be100-bffa-11e9-9044-0c914657a30b.PNG">
 
 
 
