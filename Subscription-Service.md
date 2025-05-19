@@ -46,7 +46,7 @@ All new users of the service receive a **7-day free trial** to try the service r
 
 ### 🔄 How to Subscribe
 
-Subscriptions are managed via the homebridge-gsh plugin-config screen within the Homebridge UI.  Below is an example of what the create subscription interface looks like inside the Homebridge UI:
+Subscriptions are managed via the homebridge-gsh plugin-config screen (version 4.0.0 or greater is required) within the Homebridge UI.  Below is an example of what the create subscription interface looks like inside the Homebridge UI:
 
 ![Create Subscription](https://github.com/user-attachments/assets/445c0efc-e4d6-492b-9087-d3ab3cdf2d01)
 
