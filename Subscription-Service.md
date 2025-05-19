@@ -13,8 +13,6 @@ This plugin relies on a cloud backend that securely bridges your Homebridge acce
 * Ongoing development, maintenance, and support
 * Improved reliability, logging, and monitoring
 
-Without this backend service, direct integration with Google Home is not possible.
-
 > Think of it as buying the developer a coffee each month to keep the lights on ☕️🚀
 
 ---
@@ -23,9 +21,9 @@ Without this backend service, direct integration with Google Home is not possibl
 
 If you're already using the Homebridge-GSH plugin, **you will not be immediately affected**.
 
-The subscription requirement will be gradually rolled out to existing users starting in **Mid June 2025**. The ability to create a subscription on the Plugin Config screens will appear at that time.
+The subscription requirement will be gradually rolled out to existing users starting in mid **June 2025**. The ability to create a subscription on the Plugin Config screens will appear at that time.
 
-> 🙋‍♀️ **Contributors Welcome**: If you are or have been a contributor to the Homebridge-GSH plugin or its services, please [reach out to us](https://github.com/homebridge-plugins/homebridge-gsh/issues) to have the subscription requirement waived for your account.
+> 🙋‍♀️ **Contributors Welcome**: If you are or have been a contributor to the Homebridge-GSH plugin or its services, please reach out to us directly via **Discord** to have the subscription requirement waived for your account. You can contact us via the official [Homebridge Discord server](https://discord.gg/homebridge) on the #homebridge-gsh channel.
 
 ---
 
@@ -33,35 +31,32 @@ The subscription requirement will be gradually rolled out to existing users star
 
 After a 7-day free trial, you can choose from the following plans:
 
-| Billing Option | USD     | EUR    | CAD     |
-| -------------- | ------- | ------ | ------- |
-| Monthly        | \$2.00  | €1.80  | \$2.50  |
-| Annual         | \$22.00 | €19.75 | \$27.50 |
-
-You can select your preferred currency at checkout.
-
+| Billing Option | USD       | EUR    | CAD       |
+| -------------- | --------- | ------ | --------- |
+| Monthly        | US\$2.00  | €1.80  | CA\$2.50  |
+| Annual         | US\$22.00 | €19.75 | CA\$27.50 |
 
 ---
 
 ### 🏱️ Free Trial
 
-All new users (and existing users when enrolled) receive a **7-day free trial** to try the service risk-free. You can cancel anytime during the trial with no charges.
+All new users of the service receive a **7-day free trial** to try the service risk-free. You can cancel anytime during the trial with no charges.
 
 ---
 
-### 🔄 How to Subscribe
+### 🔄 How to Subscribe and Cancel
 
-1. Visit the [registration page](https://clone.homebridge.ca/registerWelcome)
-2. Link your account with Google or GitHub
-3. Choose a subscription plan and complete payment via PayPal
-![Screen Shot 2025-05-19 at 3 00 47 PM](https://github.com/user-attachments/assets/445c0efc-e4d6-492b-9087-d3ab3cdf2d01)
-![Screen Shot 2025-05-19 at 3 06 04 PM](https://github.com/user-attachments/assets/ad568a3e-8015-4230-b7d8-1baab859007a)
+Subscriptions are managed via the homebridge-gsh plugin-config screen within the Homebridge UI.  Below is an example of what the create subscription interface looks like inside the Homebridge UI:
 
----
+![Screen Shot 2025-05-19 at 3 00 47 PM](https://github.com/user-attachments/assets/8c77fc94-e3c7-414d-baa4-e4791ed28c7c)
 
-### 🔍 Checking Your Subscription Status
+Once you select which subscription you want, a popup window will appear from PayPal to allow you to enter you payment details.
 
-Your current status is shown in the **Account Status** section of the Homebridge UI. You can also manage or cancel your subscription at any time via PayPal.
+To cancel the subscription, this is also available in the homebridge-gsh plugin-config screen within the Homebridge UI. Below is an example of what the subscription details interface looks like inside the Homebridge UI:
+
+![Screen Shot 2025-05-19 at 3 06 04 PM](https://github.com/user-attachments/assets/84656356-298f-4713-a6c5-bfe1dd345017)
+
+Please note that when cancelling a subscription, service will continue until the next payment date.
 
 ---
 
@@ -84,6 +79,7 @@ A: PayPal is the primary method. If you need an alternative, [contact us](https:
 
 **Q: What happens to inactive accounts?**
 A: Accounts that remain inactive without an active subscription for 30+ days may be deleted automatically.
+
 
 ---
 
