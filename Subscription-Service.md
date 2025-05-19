@@ -84,6 +84,7 @@ A: Accounts that remain inactive without an active subscription for 30+ days may
 
 **Q: Do you store my payment or personal information?**
 A: No. All payment details, including credit card or billing information, are handled entirely by PayPal. We do not collect or store any personal information about you beyond what is necessary to associate your Homebridge account with your subscription status.
+
 ---
 
 For detailed setup instructions, visit the [Installation Guide](https://github.com/homebridge-plugins/homebridge-gsh/wiki#installation).
