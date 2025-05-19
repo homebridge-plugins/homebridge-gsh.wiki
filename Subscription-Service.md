@@ -38,25 +38,27 @@ After a 7-day free trial, you can choose from the following plans:
 
 ---
 
-### 🏱️ Free Trial
+### 🎁 Free Trial
 
 All new users of the service receive a **7-day free trial** to try the service risk-free. You can cancel anytime during the trial with no charges.
 
 ---
 
-### 🔄 How to Subscribe and Cancel
+### 🔄 How to Subscribe
 
 Subscriptions are managed via the homebridge-gsh plugin-config screen within the Homebridge UI.  Below is an example of what the create subscription interface looks like inside the Homebridge UI:
 
-![Screen Shot 2025-05-19 at 3 00 47 PM](https://github.com/user-attachments/assets/8c77fc94-e3c7-414d-baa4-e4791ed28c7c)
+![Create Subscription](https://github.com/user-attachments/assets/445c0efc-e4d6-492b-9087-d3ab3cdf2d01)
 
 Once you select which subscription you want, a popup window will appear from PayPal to allow you to enter you payment details.
 
+### ❌ How to Cancel
+
 To cancel the subscription, this is also available in the homebridge-gsh plugin-config screen within the Homebridge UI. Below is an example of what the subscription details interface looks like inside the Homebridge UI:
 
-![Screen Shot 2025-05-19 at 3 06 04 PM](https://github.com/user-attachments/assets/84656356-298f-4713-a6c5-bfe1dd345017)
+![Subscription Details](https://github.com/user-attachments/assets/84656356-298f-4713-a6c5-bfe1dd345017)
 
-Please note that when cancelling a subscription, service will continue until the next payment date.
+Note: When cancelling your subscription, service will remain active until the end of your current billing period.
 
 ---
 
@@ -80,7 +82,8 @@ A: PayPal is the primary method. If you need an alternative, [contact us](https:
 **Q: What happens to inactive accounts?**
 A: Accounts that remain inactive without an active subscription for 30+ days may be deleted automatically.
 
-
+**Q: Do you store my payment or personal information?**
+A: No. All payment details, including credit card or billing information, are handled entirely by PayPal. We do not collect or store any personal information about you beyond what is necessary to associate your Homebridge account with your subscription status.
 ---
 
 For detailed setup instructions, visit the [Installation Guide](https://github.com/homebridge-plugins/homebridge-gsh/wiki#installation).
