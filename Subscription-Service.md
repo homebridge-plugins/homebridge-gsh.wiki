@@ -1,6 +1,6 @@
 ## 📦 Background
 
-Homebridge-Google Smart Home (GSH) uses a secure cloud service to integrate your Homebridge accessories with the Google Assistant ecosystem. To maintain reliable operation, support ongoing development, and cover cloud infrastructure costs, a subscription is required after the free trial period.
+Homebridge-Google Smart Home (GSH) uses a secure cloud service to integrate your Homebridge accessories with the Google Assistant ecosystem. To maintain reliable operation, support ongoing development, and cover cloud infrastructure costs, a subscription is required after the 7 day free trial period.
 
 ---
 
@@ -23,7 +23,7 @@ Without this backend service, direct integration with Google Home is not possibl
 
 If you're already using the Homebridge-GSH plugin, **you will not be immediately affected**.
 
-The subscription requirement will be gradually rolled out to existing users starting in **June 2025**. You’ll receive in-app notifications ahead of time, and a trial period will still be provided before any subscription is required.
+The subscription requirement will be gradually rolled out to existing users starting in **Mid June 2025**. The ability to create a subscription on the Plugin Config screens will appear at that time.
 
 > 🙋‍♀️ **Contributors Welcome**: If you are or have been a contributor to the Homebridge-GSH plugin or its services, please [reach out to us](https://github.com/homebridge-plugins/homebridge-gsh/issues) to have the subscription requirement waived for your account.
 
@@ -35,12 +35,11 @@ After a 7-day free trial, you can choose from the following plans:
 
 | Billing Option | USD     | EUR    | CAD     |
 | -------------- | ------- | ------ | ------- |
-| Monthly        | \$2.00  | €2.00  | \$2.75  |
-| Annual         | \$22.00 | €22.00 | \$30.00 |
+| Monthly        | \$2.00  | €1.80  | \$2.50  |
+| Annual         | \$22.00 | €19.75 | \$27.50 |
 
 You can select your preferred currency at checkout.
 
-> ⚠️ Note: Prices may vary slightly depending on exchange rates and PayPal processing.
 
 ---
 
