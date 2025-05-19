@@ -54,6 +54,7 @@ All new users (and existing users when enrolled) receive a **7-day free trial** 
 1. Visit the [registration page](https://clone.homebridge.ca/registerWelcome)
 2. Link your account with Google or GitHub
 3. Choose a subscription plan and complete payment via PayPal
+![Screen Shot 2025-05-19 at 3 00 47 PM](https://github.com/user-attachments/assets/445c0efc-e4d6-492b-9087-d3ab3cdf2d01)
 
 ---
 
