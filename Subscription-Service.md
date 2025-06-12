@@ -85,6 +85,9 @@ A: Accounts that remain inactive without an active subscription for 30+ days may
 **Q: Do you store my payment or personal information?**
 A: No. All payment details, including credit card or billing information, are handled entirely by PayPal. We do not collect or store any personal information about you beyond what is necessary to associate your Homebridge account with your subscription status.
 
+**Q: I need to manage multiple locations with the plugin installed, can I use the same PayPal account?**
+A: Yes you can use a single PayPal account to manage multiple subscriptions.  The linkage between the plugin and Paypal is via the plugin User ID, and not the Paypal Account.  And each subscription can have a different plugin User ID.
+
 ---
 
 For detailed setup instructions, visit the [Installation Guide](https://github.com/homebridge-plugins/homebridge-gsh/wiki#installation).
