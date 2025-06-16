@@ -1,6 +1,6 @@
 ## Installation
 
-![homebridge-gsh-signup](https://user-images.githubusercontent.com/3979615/62948031-ff228d80-be26-11e9-9e07-ef1023f28fa8.gif)
+![homebridge-gsh-signup](https://github.com/user-attachments/assets/c020eb1d-dc86-45d8-9e5d-63a773ae7e7e)
 
 ## Add Homebridge To Google Home App
 
