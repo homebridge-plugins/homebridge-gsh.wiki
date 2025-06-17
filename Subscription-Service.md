@@ -48,7 +48,7 @@ All new users of the service receive a **7-day free trial** to try the service r
 
 Subscriptions are managed via the homebridge-gsh plugin-config screen (version 4.0.0 or greater is required) within the Homebridge UI.  Below is an example of what the create subscription interface looks like inside the Homebridge UI:
 
-![Create Subscription](https://github.com/user-attachments/assets/445c0efc-e4d6-492b-9087-d3ab3cdf2d01)
+![Create Subscription](https://github.com/user-attachments/assets/2351a615-6a14-4347-a33f-fe226ac7ff3b)
 
 Once you select which subscription you want, a popup window will appear from PayPal to allow you to enter you payment details.
 
@@ -56,7 +56,8 @@ Once you select which subscription you want, a popup window will appear from Pay
 
 To cancel the subscription, this is also available in the homebridge-gsh plugin-config screen within the Homebridge UI. Below is an example of what the subscription details interface looks like inside the Homebridge UI:
 
-![Subscription Details](https://github.com/user-attachments/assets/84656356-298f-4713-a6c5-bfe1dd345017)
+![Cancel Subscription](https://github.com/user-attachments/assets/460941c8-093d-47d3-95db-4bc9a6bbd91b)
+
 
 Note: When cancelling your subscription, service will remain active until the end of your current billing period.
 
