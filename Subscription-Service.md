@@ -17,13 +17,7 @@ This plugin relies on a cloud backend that securely bridges your Homebridge acce
 
 ---
 
-### 👤 Existing Users
-
-If you're already using the Homebridge-GSH plugin, **you will not be immediately affected**.
-
-The subscription requirement will be gradually rolled out to existing users starting in **June 19, 2025**. The ability to create a subscription on the Plugin Config screens will appear at that time.  And all existing user have between 30 to 60 days to create a subscription to continue service.
-
-> 🙋‍♀️ **Contributors Welcome**: If you are or have been a contributor to the Homebridge-GSH plugin or its services, please reach out to us directly via **Discord** to have the subscription requirement waived for your account. You can contact us via the official [Homebridge Discord server](https://discord.gg/homebridge) on the #homebridge-gsh channel.
+🙋‍♀️ **Contributors Welcome**: If you are or have been a contributor to the Homebridge-GSH plugin or its services, please reach out to us directly via **Discord** to have the subscription requirement waived for your account. You can contact us via the official [Homebridge Discord server](https://discord.gg/homebridge) on the #homebridge-gsh channel.
 
 ---
 
