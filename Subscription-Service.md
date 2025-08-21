@@ -13,7 +13,7 @@ This plugin relies on a cloud backend that securely bridges your Homebridge acce
 * Ongoing development, maintenance, and support
 * Improved reliability, logging, and monitoring
 
-> Think of it as buying the developer a coffee each month to keep the lights on ☕️🚀
+Think of it as buying the developer a coffee each month to keep the lights on ☕️🚀
 
 ---
 
